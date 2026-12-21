@@ -1,0 +1,28 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#087F83</item>
+        <item name="android:statusBarColor">#EAF5F4</item>
+        <item name="android:navigationBarColor">#EAF5F4</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="CardTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">#087F83</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="CardText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">#173A40</item>
+    </style>
+    <style name="ActionButton" parent="android:style/Widget.Material.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>

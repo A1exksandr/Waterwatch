@@ -1,0 +1,92 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF5F4">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WaterWatch"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#173A40"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Водный монитор · Воронеж"
+            android:textSize="16sp"
+            android:textColor="#526D72"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card"
+            android:layout_marginBottom="12dp">
+            <TextView style="@style/CardTitle" android:text="Точка наблюдения"/>
+            <TextView
+                android:id="@+id/placeText"
+                style="@style/CardText"
+                android:text="Воронежское водохранилище"/>
+            <Button
+                android:id="@+id/placeButton"
+                style="@style/ActionButton"
+                android:text="Выбрать точку"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card"
+            android:layout_marginBottom="12dp">
+            <TextView style="@style/CardTitle" android:text="Погода сейчас"/>
+            <TextView android:id="@+id/weatherText" style="@style/CardText" android:text="Загрузка…"/>
+            <TextView style="@style/CardTitle" android:layout_marginTop="12dp" android:text="Расход воды · модель"/>
+            <TextView android:id="@+id/riverText" style="@style/CardText" android:text="Загрузка…"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="#526D72"
+                android:text="Ближайший модельный водоток. Значение не показывает чистоту воды."/>
+            <Button android:id="@+id/refreshButton" style="@style/ActionButton" android:text="Обновить данные"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card"
+            android:layout_marginBottom="12dp">
+            <TextView style="@style/CardTitle" android:text="Аккаунт · Firebase"/>
+            <TextView android:id="@+id/authText" style="@style/CardText"/>
+            <Button android:id="@+id/loginButton" style="@style/ActionButton" android:text="Вход / регистрация"/>
+            <Button android:id="@+id/logoutButton" style="@style/ActionButton" android:text="Выйти"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card">
+            <TextView style="@style/CardTitle" android:text="AppMetrica"/>
+            <TextView android:id="@+id/analyticsText" style="@style/CardText"/>
+            <Button android:id="@+id/analyticsButton" style="@style/ActionButton" android:text="Включить аналитику"/>
+            <Button android:id="@+id/eventButton" style="@style/ActionButton" android:text="Тестовое событие"/>
+        </LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Источник · Open-Meteo / GloFAS"
+            android:textSize="12sp"
+            android:textColor="#526D72"/>
+    </LinearLayout>
+</ScrollView>
